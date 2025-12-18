@@ -1,6 +1,6 @@
-# News Summarizer OOPs Project
 
-A comprehensive news summarization application combining C++ object-oriented programming with Python AI capabilities to fetch, extract, and summarize news articles using transformer models.
+# News Summarizer OOPs Project
+An intelligent real-time news summarization system that combines **C++ Object-Oriented Programming** with **Python AI models** to fetch, extract, and summarize news articles automatically.
 
 ## Project Overview
 
@@ -94,6 +94,11 @@ pip install transformers newspaper3k GoogleNews beautifulsoup4 lxml requests tor
 python summarizer.py
 ```
 
+```bash
+python summarizer.py search "AI"
+```
+
+
 ### Compiling and Running C++ Program
 
 **Compile:**
@@ -139,40 +144,9 @@ code.exe
 - `SummarizedArticle.generateSummaryFromURL()`: Generate summary from URL
 - `NewsFeed.addArticle()`: Add articles to the feed
 
-## Pushing to GitHub
 
-### Prerequisites
 
-1. Install Git: https://git-scm.com/
-2. Create a GitHub account: https://github.com
-3. Create a new repository on GitHub (do NOT initialize with README)
 
-### Setup and Push
-
-```bash
-# Initialize git repository (if not already done)
-git init
-
-# Add all files to staging
-git add .
-
-# Create initial commit
-git commit -m "Initial commit: News Summarizer OOPs Project"
-
-# Add remote repository
-git remote add origin https://github.com/yourusername/OOPs-Project.git
-
-# Push to GitHub
-git branch -M main
-git push -u origin main
-```
-
-### For Future Updates
-
-```bash
-git add .
-git commit -m "Your commit message here"
-git push
 ```
 
 ## Example Output
@@ -226,5 +200,6 @@ This project is open source and available under the MIT License.
 ## Author
 
 Aayush
+
 
 
