@@ -1,5 +1,5 @@
 
-# News Summarizer OOPs Project
+# News-Summarizer 
 An intelligent real-time news summarization system that combines **C++ Object-Oriented Programming** with **Python AI models** to fetch, extract, and summarize news articles automatically.
 
 ## Project Overview
