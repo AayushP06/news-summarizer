@@ -1,0 +1,16 @@
+
+torch==2.1.2
+newspaper3k==0.2.8
+GoogleNews==1.6.15
+beautifulsoup4==4.12.2
+lxml==6.0.0
+requests==2.31.0
+python-dateutil==2.8.2
+Pillow==10.1.0
+PyYAML==6.0.1
+jieba==0.42.1
+feedparser==6.0.10
+chardet==5.2.0
+certifi==2023.7.22
+idna==3.4
+urllib3==2.0.7

@@ -1,0 +1,27 @@
+# Virtual Environments
+newsenv/
+venv/
+.env/
+
+# HuggingFace / Transformers cache
+.cache/
+huggingface/
+.cache/huggingface/
+.cache/torch/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & temp
+*.log
+*.tmp
+*.out
