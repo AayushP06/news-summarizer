@@ -175,13 +175,7 @@ code.cpp
 
 
 
-## Future Enhancements
 
-- Add database support for storing articles
-- Implement web interface using Flask/Django
-- Add multi-language summarization support
-- Optimize model for faster inference
-- Add user authentication and personalization
 
 ## Contributing
 
